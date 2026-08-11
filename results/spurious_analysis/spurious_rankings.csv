@@ -1,0 +1,196 @@
+Rank,N_ensemble,Architecture,Threshold,Spurious_Score,Equation_S,Equation_I,Equation_R
+1,20,SharedMLP,1000,0.11066,-0.0010 S I beta,0.0057 I - 1.0096 I gamma + 0.0010 S I beta + 0.0439 I gamma^2,-0.0007 I + 1.0054 I gamma - 0.0604 I gamma^2
+2,20,SharedMLP,950,0.11066,-0.0010 S I beta,0.0057 I - 1.0096 I gamma + 0.0010 S I beta + 0.0439 I gamma^2,-0.0007 I + 1.0054 I gamma - 0.0604 I gamma^2
+3,50,ScenarioNet,1000,0.11131,-0.0010 S I beta,0.0012 I - 0.9642 I gamma + 0.0010 S I beta - 0.0999 I gamma^2,-0.0006 I + 1.0036 I gamma - 0.0097 I gamma^2
+4,50,ScenarioNet,950,0.11131,-0.0010 S I beta,0.0012 I - 0.9642 I gamma + 0.0010 S I beta - 0.0999 I gamma^2,-0.0006 I + 1.0036 I gamma - 0.0097 I gamma^2
+5,50,ScenarioNet,800,0.11339,-0.0010 S I beta,0.0012 I - 0.9642 I gamma + 0.0010 S I beta - 0.0999 I gamma^2,-0.0006 I + 1.0061 I gamma - 0.0036 I beta gamma - 0.0081 I gamma^2
+6,50,ScenarioNet,850,0.11339,-0.0010 S I beta,0.0012 I - 0.9642 I gamma + 0.0010 S I beta - 0.0999 I gamma^2,-0.0006 I + 1.0061 I gamma - 0.0036 I beta gamma - 0.0081 I gamma^2
+7,50,ScenarioNet,900,0.11339,-0.0010 S I beta,0.0012 I - 0.9642 I gamma + 0.0010 S I beta - 0.0999 I gamma^2,-0.0006 I + 1.0061 I gamma - 0.0036 I beta gamma - 0.0081 I gamma^2
+8,50,ScenarioNet,700,0.11865,-0.0010 S I beta,0.0017 I - 0.9695 I gamma + 0.0010 S I beta - 0.1046 I gamma^2,-0.0006 I + 1.0061 I gamma - 0.0036 I beta gamma - 0.0081 I gamma^2
+9,50,ScenarioNet,650,0.11865,-0.0010 S I beta,0.0017 I - 0.9695 I gamma + 0.0010 S I beta - 0.1046 I gamma^2,-0.0006 I + 1.0061 I gamma - 0.0036 I beta gamma - 0.0081 I gamma^2
+10,50,ScenarioNet,600,0.11865,-0.0010 S I beta,0.0017 I - 0.9695 I gamma + 0.0010 S I beta - 0.1046 I gamma^2,-0.0006 I + 1.0061 I gamma - 0.0036 I beta gamma - 0.0081 I gamma^2
+11,50,ScenarioNet,750,0.11865,-0.0010 S I beta,0.0017 I - 0.9695 I gamma + 0.0010 S I beta - 0.1046 I gamma^2,-0.0006 I + 1.0061 I gamma - 0.0036 I beta gamma - 0.0081 I gamma^2
+12,50,ScenarioNet,550,0.11865,-0.0010 S I beta,0.0017 I - 0.9695 I gamma + 0.0010 S I beta - 0.1046 I gamma^2,-0.0006 I + 1.0061 I gamma - 0.0036 I beta gamma - 0.0081 I gamma^2
+13,50,ScenarioNet,500,0.12209,-0.0010 S I beta - 0.0034 I beta^2,0.0017 I - 0.9695 I gamma + 0.0010 S I beta - 0.1046 I gamma^2,-0.0006 I + 1.0061 I gamma - 0.0036 I beta gamma - 0.0081 I gamma^2
+14,50,ScenarioNet,450,0.1254,-0.0010 S I beta - 0.0034 I beta^2,0.0007 I - 0.9627 I gamma + 0.0010 S I beta + 0.0012 S beta^2 - 0.1077 I gamma^2,-0.0006 I + 1.0061 I gamma - 0.0036 I beta gamma - 0.0081 I gamma^2
+15,20,SharedMLP,750,0.13411,-0.0010 S I beta,0.0067 I - 1.0192 I gamma + 0.0010 S I beta + 0.0381 I gamma^2,-0.0010 I + 0.9972 I gamma + 0.0155 I beta gamma - 0.0729 I gamma^2
+16,20,SharedMLP,700,0.13411,-0.0010 S I beta,0.0067 I - 1.0192 I gamma + 0.0010 S I beta + 0.0381 I gamma^2,-0.0010 I + 0.9972 I gamma + 0.0155 I beta gamma - 0.0729 I gamma^2
+17,20,SharedMLP,650,0.13411,-0.0010 S I beta,0.0067 I - 1.0192 I gamma + 0.0010 S I beta + 0.0381 I gamma^2,-0.0010 I + 0.9972 I gamma + 0.0155 I beta gamma - 0.0729 I gamma^2
+18,20,SharedMLP,600,0.13411,-0.0010 S I beta,0.0067 I - 1.0192 I gamma + 0.0010 S I beta + 0.0381 I gamma^2,-0.0010 I + 0.9972 I gamma + 0.0155 I beta gamma - 0.0729 I gamma^2
+19,20,SharedMLP,500,0.1372,-0.0010 S I beta - 0.0031 I beta^2,0.0067 I - 1.0192 I gamma + 0.0010 S I beta + 0.0381 I gamma^2,-0.0010 I + 0.9972 I gamma + 0.0155 I beta gamma - 0.0729 I gamma^2
+20,20,SharedMLP,550,0.1372,-0.0010 S I beta - 0.0031 I beta^2,0.0067 I - 1.0192 I gamma + 0.0010 S I beta + 0.0381 I gamma^2,-0.0010 I + 0.9972 I gamma + 0.0155 I beta gamma - 0.0729 I gamma^2
+21,20,SharedMLP,450,0.1372,-0.0010 S I beta - 0.0031 I beta^2,0.0067 I - 1.0192 I gamma + 0.0010 S I beta + 0.0381 I gamma^2,-0.0010 I + 0.9972 I gamma + 0.0155 I beta gamma - 0.0729 I gamma^2
+22,200,ScenarioNet,1000,0.13806,-0.0010 S I beta,0.0013 I - 0.9605 I gamma + 0.0010 S I beta - 0.1319 I gamma^2,1.0020 I gamma - 0.0048 I gamma^2
+23,200,ScenarioNet,950,0.13806,-0.0010 S I beta,0.0013 I - 0.9605 I gamma + 0.0010 S I beta - 0.1319 I gamma^2,1.0020 I gamma - 0.0048 I gamma^2
+24,20,ScenarioNet,1000,0.13818,-0.0010 S I beta,0.0012 I - 0.9608 I gamma + 0.0010 S I beta - 0.1039 I gamma^2,-0.0014 I + 1.0120 I gamma - 0.0317 I gamma^2
+25,20,ScenarioNet,950,0.13818,-0.0010 S I beta,0.0012 I - 0.9608 I gamma + 0.0010 S I beta - 0.1039 I gamma^2,-0.0014 I + 1.0120 I gamma - 0.0317 I gamma^2
+26,200,ScenarioNet,850,0.13878,-0.0010 S I beta,0.0013 I - 0.9605 I gamma + 0.0010 S I beta - 0.1319 I gamma^2,1.0033 I gamma - 0.0026 I beta gamma - 0.0030 I gamma^2
+27,200,ScenarioNet,900,0.13878,-0.0010 S I beta,0.0013 I - 0.9605 I gamma + 0.0010 S I beta - 0.1319 I gamma^2,1.0033 I gamma - 0.0026 I beta gamma - 0.0030 I gamma^2
+28,20,ScenarioNet,850,0.13892,-0.0010 S I beta,0.0012 I - 0.9608 I gamma + 0.0010 S I beta - 0.1039 I gamma^2,-0.0013 I + 1.0144 I gamma - 0.0046 I beta gamma - 0.0279 I gamma^2
+29,20,ScenarioNet,900,0.13892,-0.0010 S I beta,0.0012 I - 0.9608 I gamma + 0.0010 S I beta - 0.1039 I gamma^2,-0.0013 I + 1.0144 I gamma - 0.0046 I beta gamma - 0.0279 I gamma^2
+30,20,SharedMLP,900,0.13896,-0.0010 S I beta,0.0057 I - 1.0096 I gamma + 0.0010 S I beta + 0.0439 I gamma^2,-0.0010 I + 0.9972 I gamma + 0.0155 I beta gamma - 0.0729 I gamma^2
+31,20,SharedMLP,850,0.13896,-0.0010 S I beta,0.0057 I - 1.0096 I gamma + 0.0010 S I beta + 0.0439 I gamma^2,-0.0010 I + 0.9972 I gamma + 0.0155 I beta gamma - 0.0729 I gamma^2
+32,20,SharedMLP,800,0.13896,-0.0010 S I beta,0.0057 I - 1.0096 I gamma + 0.0010 S I beta + 0.0439 I gamma^2,-0.0010 I + 0.9972 I gamma + 0.0155 I beta gamma - 0.0729 I gamma^2
+33,50,SharedMLP,1000,0.14946,-0.0010 S I beta,0.0013 I - 0.9720 I gamma + 0.0010 S I beta - 0.1400 I gamma^2,-0.0014 I + 1.0190 I gamma - 0.0067 I gamma^2
+34,50,SharedMLP,900,0.14946,-0.0010 S I beta,0.0013 I - 0.9720 I gamma + 0.0010 S I beta - 0.1400 I gamma^2,-0.0014 I + 1.0190 I gamma - 0.0067 I gamma^2
+35,50,SharedMLP,950,0.14946,-0.0010 S I beta,0.0013 I - 0.9720 I gamma + 0.0010 S I beta - 0.1400 I gamma^2,-0.0014 I + 1.0190 I gamma - 0.0067 I gamma^2
+36,20,ScenarioNet,700,0.15021,-0.0010 S I beta,0.0026 I - 0.9751 I gamma + 0.0010 S I beta - 0.1138 I gamma^2,-0.0013 I + 1.0144 I gamma - 0.0046 I beta gamma - 0.0279 I gamma^2
+37,20,ScenarioNet,650,0.15021,-0.0010 S I beta,0.0026 I - 0.9751 I gamma + 0.0010 S I beta - 0.1138 I gamma^2,-0.0013 I + 1.0144 I gamma - 0.0046 I beta gamma - 0.0279 I gamma^2
+38,20,ScenarioNet,600,0.15021,-0.0010 S I beta,0.0026 I - 0.9751 I gamma + 0.0010 S I beta - 0.1138 I gamma^2,-0.0013 I + 1.0144 I gamma - 0.0046 I beta gamma - 0.0279 I gamma^2
+39,20,ScenarioNet,750,0.15021,-0.0010 S I beta,0.0026 I - 0.9751 I gamma + 0.0010 S I beta - 0.1138 I gamma^2,-0.0013 I + 1.0144 I gamma - 0.0046 I beta gamma - 0.0279 I gamma^2
+40,20,ScenarioNet,800,0.15021,-0.0010 S I beta,0.0026 I - 0.9751 I gamma + 0.0010 S I beta - 0.1138 I gamma^2,-0.0013 I + 1.0144 I gamma - 0.0046 I beta gamma - 0.0279 I gamma^2
+41,20,ScenarioNet,550,0.15021,-0.0010 S I beta,0.0026 I - 0.9751 I gamma + 0.0010 S I beta - 0.1138 I gamma^2,-0.0013 I + 1.0144 I gamma - 0.0046 I beta gamma - 0.0279 I gamma^2
+42,50,SeparateNNs,600,0.151,-0.0011 S I beta,-0.0006 I - 0.9540 I gamma + 0.0010 S I beta - 0.1189 I gamma^2,-0.0019 I + 1.0272 I gamma - 0.0150 I beta gamma - 0.0146 I gamma^2
+43,50,SeparateNNs,650,0.151,-0.0011 S I beta,-0.0006 I - 0.9540 I gamma + 0.0010 S I beta - 0.1189 I gamma^2,-0.0019 I + 1.0272 I gamma - 0.0150 I beta gamma - 0.0146 I gamma^2
+44,50,SeparateNNs,700,0.151,-0.0011 S I beta,-0.0006 I - 0.9540 I gamma + 0.0010 S I beta - 0.1189 I gamma^2,-0.0019 I + 1.0272 I gamma - 0.0150 I beta gamma - 0.0146 I gamma^2
+45,150,SeparateNNs,950,0.1511,-0.0010 S I beta,0.0022 I - 0.9621 I gamma + 0.0010 S I beta - 0.1289 I gamma^2,-0.0010 I + 1.0084 I gamma - 0.0190 I gamma^2
+46,150,SeparateNNs,1000,0.1511,-0.0010 S I beta,0.0022 I - 0.9621 I gamma + 0.0010 S I beta - 0.1289 I gamma^2,-0.0010 I + 1.0084 I gamma - 0.0190 I gamma^2
+47,150,SeparateNNs,900,0.15122,-0.0010 S I beta,0.0022 I - 0.9621 I gamma + 0.0010 S I beta - 0.1289 I gamma^2,-0.0010 I + 1.0083 I gamma - 0.0191 I gamma^2
+48,50,SeparateNNs,550,0.1522,-0.0011 S I beta - 0.0012 I beta^2,-0.0006 I - 0.9540 I gamma + 0.0010 S I beta - 0.1189 I gamma^2,-0.0019 I + 1.0272 I gamma - 0.0150 I beta gamma - 0.0146 I gamma^2
+49,50,SharedMLP,800,0.15319,-0.0010 S I beta,0.0013 I - 0.9720 I gamma + 0.0010 S I beta - 0.1400 I gamma^2,-0.0014 I + 1.0235 I gamma - 0.0066 I beta gamma - 0.0038 I gamma^2
+50,50,SharedMLP,850,0.15319,-0.0010 S I beta,0.0013 I - 0.9720 I gamma + 0.0010 S I beta - 0.1400 I gamma^2,-0.0014 I + 1.0235 I gamma - 0.0066 I beta gamma - 0.0038 I gamma^2
+51,20,ScenarioNet,500,0.15326,-0.0010 S I beta - 0.0031 I beta^2,0.0026 I - 0.9751 I gamma + 0.0010 S I beta - 0.1138 I gamma^2,-0.0013 I + 1.0144 I gamma - 0.0046 I beta gamma - 0.0279 I gamma^2
+52,20,ScenarioNet,450,0.15415,-0.0010 S I beta - 0.0031 I beta^2,0.0017 I - 0.9698 I gamma + 0.0010 S I beta + 0.0011 S beta^2 - 0.1144 I gamma^2,-0.0013 I + 1.0144 I gamma - 0.0046 I beta gamma - 0.0279 I gamma^2
+53,200,ScenarioNet,750,0.15527,-0.0010 S I beta,0.0037 I - 0.9833 I gamma + 0.0010 S I beta - 0.1461 I gamma^2,1.0033 I gamma - 0.0026 I beta gamma - 0.0030 I gamma^2
+54,200,ScenarioNet,800,0.15527,-0.0010 S I beta,0.0037 I - 0.9833 I gamma + 0.0010 S I beta - 0.1461 I gamma^2,1.0033 I gamma - 0.0026 I beta gamma - 0.0030 I gamma^2
+55,200,ScenarioNet,550,0.15527,-0.0010 S I beta,0.0037 I - 0.9833 I gamma + 0.0010 S I beta - 0.1461 I gamma^2,1.0033 I gamma - 0.0026 I beta gamma - 0.0030 I gamma^2
+56,200,ScenarioNet,700,0.15527,-0.0010 S I beta,0.0037 I - 0.9833 I gamma + 0.0010 S I beta - 0.1461 I gamma^2,1.0033 I gamma - 0.0026 I beta gamma - 0.0030 I gamma^2
+57,200,ScenarioNet,600,0.15527,-0.0010 S I beta,0.0037 I - 0.9833 I gamma + 0.0010 S I beta - 0.1461 I gamma^2,1.0033 I gamma - 0.0026 I beta gamma - 0.0030 I gamma^2
+58,200,ScenarioNet,650,0.15527,-0.0010 S I beta,0.0037 I - 0.9833 I gamma + 0.0010 S I beta - 0.1461 I gamma^2,1.0033 I gamma - 0.0026 I beta gamma - 0.0030 I gamma^2
+59,200,ScenarioNet,400,0.15695,-0.0010 S I beta - 0.0014 S beta^2,0.0027 I - 0.9776 I gamma + 0.0010 S I beta + 0.0012 S beta^2 - 0.1461 I gamma^2,1.0033 I gamma - 0.0026 I beta gamma - 0.0030 I gamma^2
+60,200,ScenarioNet,500,0.15838,-0.0010 S I beta - 0.0031 I beta^2,0.0037 I - 0.9833 I gamma + 0.0010 S I beta - 0.1461 I gamma^2,1.0033 I gamma - 0.0026 I beta gamma - 0.0030 I gamma^2
+61,200,ScenarioNet,450,0.15871,-0.0010 S I beta - 0.0031 I beta^2,0.0027 I - 0.9776 I gamma + 0.0010 S I beta + 0.0012 S beta^2 - 0.1461 I gamma^2,1.0033 I gamma - 0.0026 I beta gamma - 0.0030 I gamma^2
+62,50,SeparateNNs,900,0.16107,-0.0011 S I beta,0.0015 I - 0.9757 I gamma + 0.0011 S I beta - 0.1367 I gamma^2,-0.0019 I + 1.0170 I gamma - 0.0209 I gamma^2
+63,50,SeparateNNs,950,0.16107,-0.0011 S I beta,0.0015 I - 0.9757 I gamma + 0.0011 S I beta - 0.1367 I gamma^2,-0.0019 I + 1.0170 I gamma - 0.0209 I gamma^2
+64,50,SeparateNNs,1000,0.16107,-0.0011 S I beta,0.0015 I - 0.9757 I gamma + 0.0011 S I beta - 0.1367 I gamma^2,-0.0019 I + 1.0170 I gamma - 0.0209 I gamma^2
+65,50,SeparateNNs,500,0.16319,-0.0011 S I beta - 0.0024 S beta^2 - 0.0008 I beta^2,-0.0019 I - 0.9456 I gamma + 0.0010 S I beta + 0.0015 S beta^2 - 0.1250 I gamma^2,-0.0019 I + 1.0272 I gamma - 0.0150 I beta gamma - 0.0146 I gamma^2
+66,50,SharedMLP,700,0.1665,-0.0010 S I beta,0.0027 I - 0.9861 I gamma + 0.0010 S I beta - 0.1519 I gamma^2,-0.0014 I + 1.0235 I gamma - 0.0066 I beta gamma - 0.0038 I gamma^2
+67,50,SharedMLP,600,0.1665,-0.0010 S I beta,0.0027 I - 0.9861 I gamma + 0.0010 S I beta - 0.1519 I gamma^2,-0.0014 I + 1.0235 I gamma - 0.0066 I beta gamma - 0.0038 I gamma^2
+68,50,SharedMLP,650,0.1665,-0.0010 S I beta,0.0027 I - 0.9861 I gamma + 0.0010 S I beta - 0.1519 I gamma^2,-0.0014 I + 1.0235 I gamma - 0.0066 I beta gamma - 0.0038 I gamma^2
+69,50,SharedMLP,750,0.1665,-0.0010 S I beta,0.0027 I - 0.9861 I gamma + 0.0010 S I beta - 0.1519 I gamma^2,-0.0014 I + 1.0235 I gamma - 0.0066 I beta gamma - 0.0038 I gamma^2
+70,150,ScenarioNet,1000,0.16785,-0.0010 S I beta,-0.9453 I gamma + 0.0010 S I beta - 0.1629 I gamma^2,1.0010 I gamma - 0.0050 I gamma^2
+71,150,ScenarioNet,950,0.16785,-0.0010 S I beta,-0.9453 I gamma + 0.0010 S I beta - 0.1629 I gamma^2,1.0010 I gamma - 0.0050 I gamma^2
+72,150,ScenarioNet,900,0.1695,-0.0010 S I beta,-0.9453 I gamma + 0.0010 S I beta - 0.1629 I gamma^2,1.0032 I gamma - 0.0034 I beta gamma - 0.0032 I gamma^2
+73,50,SeparateNNs,750,0.16975,-0.0011 S I beta,0.0015 I - 0.9757 I gamma + 0.0011 S I beta - 0.1367 I gamma^2,-0.0019 I + 1.0272 I gamma - 0.0150 I beta gamma - 0.0146 I gamma^2
+74,50,SeparateNNs,850,0.16975,-0.0011 S I beta,0.0015 I - 0.9757 I gamma + 0.0011 S I beta - 0.1367 I gamma^2,-0.0019 I + 1.0272 I gamma - 0.0150 I beta gamma - 0.0146 I gamma^2
+75,50,SeparateNNs,800,0.16975,-0.0011 S I beta,0.0015 I - 0.9757 I gamma + 0.0011 S I beta - 0.1367 I gamma^2,-0.0019 I + 1.0272 I gamma - 0.0150 I beta gamma - 0.0146 I gamma^2
+76,50,SharedMLP,550,0.16982,-0.0010 S I beta - 0.0033 S beta^2,0.0027 I - 0.9861 I gamma + 0.0010 S I beta - 0.1519 I gamma^2,-0.0014 I + 1.0235 I gamma - 0.0066 I beta gamma - 0.0038 I gamma^2
+77,150,SeparateNNs,750,0.17083,-0.0009 S I beta,0.0044 I - 0.9834 I gamma + 0.0010 S I beta - 0.1463 I gamma^2,-0.0010 I + 1.0083 I gamma - 0.0191 I gamma^2
+78,150,SeparateNNs,550,0.17083,-0.0010 S I beta,0.0044 I - 0.9834 I gamma + 0.0010 S I beta - 0.1463 I gamma^2,-0.0010 I + 1.0083 I gamma - 0.0191 I gamma^2
+79,150,SeparateNNs,800,0.17083,-0.0009 S I beta,0.0044 I - 0.9834 I gamma + 0.0010 S I beta - 0.1463 I gamma^2,-0.0010 I + 1.0083 I gamma - 0.0191 I gamma^2
+80,150,SeparateNNs,650,0.17083,-0.0010 S I beta,0.0044 I - 0.9834 I gamma + 0.0010 S I beta - 0.1463 I gamma^2,-0.0010 I + 1.0083 I gamma - 0.0191 I gamma^2
+81,150,SeparateNNs,850,0.17083,-0.0010 S I beta,0.0044 I - 0.9834 I gamma + 0.0010 S I beta - 0.1463 I gamma^2,-0.0010 I + 1.0083 I gamma - 0.0191 I gamma^2
+82,150,SeparateNNs,700,0.17083,-0.0010 S I beta,0.0044 I - 0.9834 I gamma + 0.0010 S I beta - 0.1463 I gamma^2,-0.0010 I + 1.0083 I gamma - 0.0191 I gamma^2
+83,150,SeparateNNs,600,0.17083,-0.0010 S I beta,0.0044 I - 0.9834 I gamma + 0.0010 S I beta - 0.1463 I gamma^2,-0.0010 I + 1.0083 I gamma - 0.0191 I gamma^2
+84,150,SeparateNNs,500,0.17479,-0.0010 S I beta - 0.0040 I beta^2,0.0044 I - 0.9834 I gamma + 0.0010 S I beta - 0.1463 I gamma^2,-0.0010 I + 1.0083 I gamma - 0.0191 I gamma^2
+85,150,SeparateNNs,450,0.17701,-0.0010 S I beta - 0.0040 I beta^2,0.0032 I - 0.9753 I gamma + 0.0010 S I beta + 0.0015 S beta^2 - 0.1483 I gamma^2,-0.0010 I + 1.0083 I gamma - 0.0191 I gamma^2
+86,50,SharedMLP,500,0.18081,-0.0010 S I beta - 0.0033 S beta^2 - 0.0021 I beta^2,-0.9697 I gamma + 0.0010 S I beta + 0.0029 S beta^2 - 0.1606 I gamma^2,-0.0014 I + 1.0235 I gamma - 0.0066 I beta gamma - 0.0038 I gamma^2
+87,50,SharedMLP,450,0.18081,-0.0010 S I beta - 0.0033 S beta^2 - 0.0021 I beta^2,-0.9697 I gamma + 0.0010 S I beta + 0.0029 S beta^2 - 0.1606 I gamma^2,-0.0014 I + 1.0235 I gamma - 0.0066 I beta gamma - 0.0038 I gamma^2
+88,20,SharedMLP,400,0.18193,-0.0010 S I beta,0.0103 I - 0.0147 I beta - 1.0021 I gamma + 0.0010 S I beta + 0.0121 I beta^2 - 0.0197 I beta gamma + 0.0357 I gamma^2,-0.0010 I + 0.9972 I gamma + 0.0155 I beta gamma - 0.0729 I gamma^2
+89,200,SeparateNNs,900,0.19046,-0.0010 S I beta,0.0085 I - 1.0134 I gamma + 0.0010 S I beta - 0.0989 I gamma^2,0.0013 I + 0.9741 I gamma + 0.0817 I gamma^2
+90,200,SeparateNNs,950,0.19046,-0.0010 S I beta,0.0085 I - 1.0134 I gamma + 0.0010 S I beta - 0.0989 I gamma^2,0.0013 I + 0.9741 I gamma + 0.0817 I gamma^2
+91,200,SeparateNNs,1000,0.19046,-0.0010 S I beta,0.0085 I - 1.0134 I gamma + 0.0010 S I beta - 0.0989 I gamma^2,0.0013 I + 0.9741 I gamma + 0.0817 I gamma^2
+92,150,SharedMLP,1000,0.19072,-0.0010 S I beta,-0.9479 I gamma + 0.0010 S I beta - 0.1507 I gamma^2,0.9882 I gamma + 0.0400 I gamma^2
+93,150,SharedMLP,950,0.19072,-0.0010 S I beta,-0.9479 I gamma + 0.0010 S I beta - 0.1507 I gamma^2,0.9882 I gamma + 0.0400 I gamma^2
+94,150,ScenarioNet,750,0.1917,-0.0010 S I beta,0.0024 I - 0.9696 I gamma + 0.0010 S I beta - 0.1826 I gamma^2,1.0032 I gamma - 0.0034 I beta gamma - 0.0032 I gamma^2
+95,150,ScenarioNet,650,0.1917,-0.0010 S I beta,0.0024 I - 0.9696 I gamma + 0.0010 S I beta - 0.1826 I gamma^2,1.0032 I gamma - 0.0034 I beta gamma - 0.0032 I gamma^2
+96,150,ScenarioNet,550,0.1917,-0.0010 S I beta,0.0024 I - 0.9696 I gamma + 0.0010 S I beta - 0.1826 I gamma^2,1.0032 I gamma - 0.0034 I beta gamma - 0.0032 I gamma^2
+97,150,ScenarioNet,850,0.1917,-0.0010 S I beta,0.0024 I - 0.9696 I gamma + 0.0010 S I beta - 0.1826 I gamma^2,1.0032 I gamma - 0.0034 I beta gamma - 0.0032 I gamma^2
+98,150,ScenarioNet,800,0.1917,-0.0010 S I beta,0.0024 I - 0.9696 I gamma + 0.0010 S I beta - 0.1826 I gamma^2,1.0032 I gamma - 0.0034 I beta gamma - 0.0032 I gamma^2
+99,150,ScenarioNet,700,0.1917,-0.0010 S I beta,0.0024 I - 0.9696 I gamma + 0.0010 S I beta - 0.1826 I gamma^2,1.0032 I gamma - 0.0034 I beta gamma - 0.0032 I gamma^2
+100,150,ScenarioNet,600,0.1917,-0.0010 S I beta,0.0024 I - 0.9696 I gamma + 0.0010 S I beta - 0.1826 I gamma^2,1.0032 I gamma - 0.0034 I beta gamma - 0.0032 I gamma^2
+101,150,ScenarioNet,500,0.19457,-0.0010 S I beta - 0.0029 I beta^2,0.0024 I - 0.9696 I gamma + 0.0010 S I beta - 0.1826 I gamma^2,1.0032 I gamma - 0.0034 I beta gamma - 0.0032 I gamma^2
+102,150,ScenarioNet,450,0.19639,-0.0010 S I beta - 0.0029 I beta^2,0.0015 I - 0.9635 I gamma + 0.0010 S I beta + 0.0012 S beta^2 - 0.1842 I gamma^2,1.0032 I gamma - 0.0034 I beta gamma - 0.0032 I gamma^2
+103,100,SharedMLP,950,0.19904,-0.0010 S I beta,-0.0013 I - 0.9515 I gamma + 0.0010 S I beta - 0.1625 I gamma^2,1.0085 I gamma - 0.0353 I gamma^2
+104,100,SharedMLP,1000,0.19904,-0.0010 S I beta,-0.0013 I - 0.9515 I gamma + 0.0010 S I beta - 0.1625 I gamma^2,1.0085 I gamma - 0.0353 I gamma^2
+105,100,SharedMLP,900,0.19904,-0.0010 S I beta,-0.0013 I - 0.9515 I gamma + 0.0010 S I beta - 0.1625 I gamma^2,1.0085 I gamma - 0.0353 I gamma^2
+106,150,SharedMLP,900,0.20118,-0.0010 S I beta,-0.9479 I gamma + 0.0010 S I beta - 0.1507 I gamma^2,0.9926 I gamma - 0.0069 I beta gamma + 0.0436 I gamma^2
+107,150,SharedMLP,550,0.21851,-0.0010 S I beta,0.0018 I - 0.9673 I gamma + 0.0010 S I beta - 0.1662 I gamma^2,0.9926 I gamma - 0.0069 I beta gamma + 0.0436 I gamma^2
+108,150,SharedMLP,600,0.21851,-0.0010 S I beta,0.0018 I - 0.9673 I gamma + 0.0010 S I beta - 0.1662 I gamma^2,0.9926 I gamma - 0.0069 I beta gamma + 0.0436 I gamma^2
+109,150,SharedMLP,700,0.21851,-0.0010 S I beta,0.0018 I - 0.9673 I gamma + 0.0010 S I beta - 0.1662 I gamma^2,0.9926 I gamma - 0.0069 I beta gamma + 0.0436 I gamma^2
+110,150,SharedMLP,650,0.21851,-0.0010 S I beta,0.0018 I - 0.9673 I gamma + 0.0010 S I beta - 0.1662 I gamma^2,0.9926 I gamma - 0.0069 I beta gamma + 0.0436 I gamma^2
+111,150,SharedMLP,750,0.21851,-0.0010 S I beta,0.0018 I - 0.9673 I gamma + 0.0010 S I beta - 0.1662 I gamma^2,0.9926 I gamma - 0.0069 I beta gamma + 0.0436 I gamma^2
+112,150,SharedMLP,850,0.21851,-0.0010 S I beta,0.0018 I - 0.9673 I gamma + 0.0010 S I beta - 0.1662 I gamma^2,0.9926 I gamma - 0.0069 I beta gamma + 0.0436 I gamma^2
+113,150,SharedMLP,800,0.21851,-0.0010 S I beta,0.0018 I - 0.9673 I gamma + 0.0010 S I beta - 0.1662 I gamma^2,0.9926 I gamma - 0.0069 I beta gamma + 0.0436 I gamma^2
+114,150,SharedMLP,500,0.22095,-0.0010 S I beta - 0.0024 I beta^2,0.0018 I - 0.9673 I gamma + 0.0010 S I beta - 0.1662 I gamma^2,0.9926 I gamma - 0.0069 I beta gamma + 0.0436 I gamma^2
+115,150,SharedMLP,450,0.22095,-0.0010 S I beta - 0.0024 I beta^2,0.0018 I - 0.9673 I gamma + 0.0010 S I beta - 0.1662 I gamma^2,0.9926 I gamma - 0.0069 I beta gamma + 0.0436 I gamma^2
+116,100,ScenarioNet,1000,0.22295,-0.0010 S I beta,-0.0006 I - 0.9365 I gamma + 0.0010 S I beta - 0.1971 I gamma^2,0.0006 I + 0.9906 I gamma + 0.0246 I gamma^2
+117,100,ScenarioNet,900,0.22295,-0.0010 S I beta,-0.0006 I - 0.9365 I gamma + 0.0010 S I beta - 0.1971 I gamma^2,0.0006 I + 0.9906 I gamma + 0.0246 I gamma^2
+118,100,ScenarioNet,950,0.22295,-0.0010 S I beta,-0.0006 I - 0.9365 I gamma + 0.0010 S I beta - 0.1971 I gamma^2,0.0006 I + 0.9906 I gamma + 0.0246 I gamma^2
+119,100,SharedMLP,650,0.23548,-0.0010 S I beta,0.0030 I - 0.9924 I gamma + 0.0010 S I beta - 0.1930 I gamma^2,1.0061 I gamma + 0.0034 I beta gamma - 0.0361 I gamma^2
+120,100,SharedMLP,850,0.23548,-0.0010 S I beta,0.0030 I - 0.9924 I gamma + 0.0010 S I beta - 0.1930 I gamma^2,1.0061 I gamma + 0.0034 I beta gamma - 0.0361 I gamma^2
+121,100,SharedMLP,700,0.23548,-0.0010 S I beta,0.0030 I - 0.9924 I gamma + 0.0010 S I beta - 0.1930 I gamma^2,1.0061 I gamma + 0.0034 I beta gamma - 0.0361 I gamma^2
+122,100,SharedMLP,800,0.23548,-0.0010 S I beta,0.0030 I - 0.9924 I gamma + 0.0010 S I beta - 0.1930 I gamma^2,1.0061 I gamma + 0.0034 I beta gamma - 0.0361 I gamma^2
+123,100,SharedMLP,750,0.23548,-0.0010 S I beta,0.0030 I - 0.9924 I gamma + 0.0010 S I beta - 0.1930 I gamma^2,1.0061 I gamma + 0.0034 I beta gamma - 0.0361 I gamma^2
+124,100,SharedMLP,600,0.23875,-0.0010 S I beta - 0.0033 S beta^2,0.0030 I - 0.9924 I gamma + 0.0010 S I beta - 0.1930 I gamma^2,1.0061 I gamma + 0.0034 I beta gamma - 0.0361 I gamma^2
+125,200,SharedMLP,950,0.24141,-0.0010 S I beta,0.0024 I - 0.9576 I gamma + 0.0010 S I beta - 0.1844 I gamma^2,-0.0008 I + 1.0161 I gamma - 0.0538 I gamma^2
+126,200,SharedMLP,1000,0.24141,-0.0010 S I beta,0.0024 I - 0.9576 I gamma + 0.0010 S I beta - 0.1844 I gamma^2,-0.0008 I + 1.0161 I gamma - 0.0538 I gamma^2
+127,200,SeparateNNs,750,0.24165,-0.0010 S I beta,0.0082 I - 1.0105 I gamma + 0.0010 S I beta - 0.0966 I gamma^2,0.0020 I + 0.9897 I gamma - 0.0306 I beta gamma + 0.1043 I gamma^2
+128,200,SeparateNNs,650,0.24165,-0.0011 S I beta,0.0082 I - 1.0105 I gamma + 0.0010 S I beta - 0.0966 I gamma^2,0.0020 I + 0.9897 I gamma - 0.0306 I beta gamma + 0.1043 I gamma^2
+129,200,SeparateNNs,700,0.24165,-0.0011 S I beta,0.0082 I - 1.0105 I gamma + 0.0010 S I beta - 0.0966 I gamma^2,0.0020 I + 0.9897 I gamma - 0.0306 I beta gamma + 0.1043 I gamma^2
+130,200,SeparateNNs,800,0.24429,-0.0010 S I beta,0.0085 I - 1.0134 I gamma + 0.0010 S I beta - 0.0989 I gamma^2,0.0020 I + 0.9897 I gamma - 0.0306 I beta gamma + 0.1043 I gamma^2
+131,200,SeparateNNs,850,0.24429,-0.0010 S I beta,0.0085 I - 1.0134 I gamma + 0.0010 S I beta - 0.0989 I gamma^2,0.0020 I + 0.9897 I gamma - 0.0306 I beta gamma + 0.1043 I gamma^2
+132,200,SeparateNNs,550,0.24512,-0.0010 S I beta - 0.0035 S beta^2,0.0082 I - 1.0105 I gamma + 0.0010 S I beta - 0.0966 I gamma^2,0.0020 I + 0.9897 I gamma - 0.0306 I beta gamma + 0.1043 I gamma^2
+133,200,SeparateNNs,600,0.24512,-0.0010 S I beta - 0.0035 S beta^2,0.0082 I - 1.0105 I gamma + 0.0010 S I beta - 0.0966 I gamma^2,0.0020 I + 0.9897 I gamma - 0.0306 I beta gamma + 0.1043 I gamma^2
+134,200,SeparateNNs,500,0.24873,-0.0010 S I beta - 0.0033 S beta^2 - 0.0038 I beta^2,0.0066 I - 1.0013 I gamma + 0.0010 S I beta + 0.0022 S beta^2 - 0.0959 I gamma^2,0.0020 I + 0.9897 I gamma - 0.0306 I beta gamma + 0.1043 I gamma^2
+135,200,SeparateNNs,450,0.24873,-0.0010 S I beta - 0.0033 S beta^2 - 0.0038 I beta^2,0.0066 I - 1.0013 I gamma + 0.0010 S I beta + 0.0022 S beta^2 - 0.0959 I gamma^2,0.0020 I + 0.9897 I gamma - 0.0306 I beta gamma + 0.1043 I gamma^2
+136,100,ScenarioNet,400,0.25006,-0.0010 S I beta - 0.0014 S beta^2,0.0008 I - 0.9528 I gamma + 0.0010 S I beta + 0.0011 S beta^2 - 0.2213 I gamma^2,0.0013 I - 0.0010 I beta + 0.9911 I gamma + 0.0232 I gamma^2
+137,100,ScenarioNet,600,0.2515,-0.0010 S I beta,0.0018 I - 0.9596 I gamma + 0.0010 S I beta - 0.2182 I gamma^2,0.0006 I + 0.9942 I gamma - 0.0050 I beta gamma + 0.0258 I gamma^2
+138,100,ScenarioNet,750,0.2515,-0.0010 S I beta,0.0018 I - 0.9596 I gamma + 0.0010 S I beta - 0.2182 I gamma^2,0.0006 I + 0.9942 I gamma - 0.0050 I beta gamma + 0.0258 I gamma^2
+139,100,ScenarioNet,850,0.2515,-0.0010 S I beta,0.0018 I - 0.9596 I gamma + 0.0010 S I beta - 0.2182 I gamma^2,0.0006 I + 0.9942 I gamma - 0.0050 I beta gamma + 0.0258 I gamma^2
+140,100,ScenarioNet,650,0.2515,-0.0010 S I beta,0.0018 I - 0.9596 I gamma + 0.0010 S I beta - 0.2182 I gamma^2,0.0006 I + 0.9942 I gamma - 0.0050 I beta gamma + 0.0258 I gamma^2
+141,100,ScenarioNet,800,0.2515,-0.0010 S I beta,0.0018 I - 0.9596 I gamma + 0.0010 S I beta - 0.2182 I gamma^2,0.0006 I + 0.9942 I gamma - 0.0050 I beta gamma + 0.0258 I gamma^2
+142,100,ScenarioNet,700,0.2515,-0.0010 S I beta,0.0018 I - 0.9596 I gamma + 0.0010 S I beta - 0.2182 I gamma^2,0.0006 I + 0.9942 I gamma - 0.0050 I beta gamma + 0.0258 I gamma^2
+143,100,ScenarioNet,550,0.2515,-0.0010 S I beta,0.0018 I - 0.9596 I gamma + 0.0010 S I beta - 0.2182 I gamma^2,0.0006 I + 0.9942 I gamma - 0.0050 I beta gamma + 0.0258 I gamma^2
+144,100,SharedMLP,450,0.25263,-0.0010 S I beta - 0.0033 S beta^2,-0.9708 I gamma + 0.0010 S I beta + 0.0034 S beta^2 - 0.2064 I gamma^2,1.0061 I gamma + 0.0034 I beta gamma - 0.0361 I gamma^2
+145,100,SharedMLP,500,0.25264,-0.0010 S I beta - 0.0033 S beta^2,-0.9708 I gamma + 0.0010 S I beta + 0.0034 S beta^2 - 0.2064 I gamma^2,1.0061 I gamma + 0.0034 I beta gamma - 0.0361 I gamma^2
+146,100,SharedMLP,550,0.25264,-0.0010 S I beta - 0.0033 S beta^2,-0.9708 I gamma + 0.0010 S I beta + 0.0034 S beta^2 - 0.2064 I gamma^2,1.0061 I gamma + 0.0034 I beta gamma - 0.0361 I gamma^2
+147,100,ScenarioNet,500,0.25453,-0.0010 S I beta - 0.0030 I beta^2,0.0018 I - 0.9596 I gamma + 0.0010 S I beta - 0.2182 I gamma^2,0.0006 I + 0.9942 I gamma - 0.0050 I beta gamma + 0.0258 I gamma^2
+148,100,SharedMLP,400,0.25726,-0.0010 S I beta - 0.0033 S beta^2,-0.9708 I gamma + 0.0010 S I beta + 0.0034 S beta^2 - 0.2064 I gamma^2,-0.0018 I + 0.0026 I beta + 1.0144 I gamma - 0.0107 I beta gamma - 0.0290 I gamma^2
+149,100,ScenarioNet,450,0.25775,-0.0010 S I beta - 0.0030 I beta^2,0.0008 I - 0.9528 I gamma + 0.0010 S I beta + 0.0011 S beta^2 - 0.2213 I gamma^2,0.0006 I + 0.9942 I gamma - 0.0050 I beta gamma + 0.0258 I gamma^2
+150,200,SharedMLP,850,0.2645,-0.0010 S I beta,0.0024 I - 0.9576 I gamma + 0.0010 S I beta - 0.1844 I gamma^2,-0.0011 I + 1.0093 I gamma + 0.0133 I beta gamma - 0.0633 I gamma^2
+151,200,SharedMLP,800,0.2645,-0.0010 S I beta,0.0024 I - 0.9576 I gamma + 0.0010 S I beta - 0.1844 I gamma^2,-0.0011 I + 1.0093 I gamma + 0.0133 I beta gamma - 0.0633 I gamma^2
+152,200,SharedMLP,900,0.2645,-0.0010 S I beta,0.0024 I - 0.9576 I gamma + 0.0010 S I beta - 0.1844 I gamma^2,-0.0011 I + 1.0093 I gamma + 0.0133 I beta gamma - 0.0633 I gamma^2
+153,20,ScenarioNet,400,0.26972,-0.0010 S I beta - 0.0013 S beta^2 + 0.0005 I beta^2 - 0.0226 I beta gamma,0.0096 I - 0.0145 I beta - 1.0063 I gamma + 0.0010 S I beta + 0.0011 S beta^2 + 0.0058 I beta^2 + 0.0464 I beta gamma - 0.1341 I gamma^2,-0.0013 I + 1.0144 I gamma - 0.0046 I beta gamma - 0.0279 I gamma^2
+154,200,SharedMLP,750,0.28177,-0.0010 S I beta,0.0050 I - 0.9823 I gamma + 0.0010 S I beta - 0.1991 I gamma^2,-0.0011 I + 1.0093 I gamma + 0.0133 I beta gamma - 0.0633 I gamma^2
+155,200,SharedMLP,700,0.28177,-0.0010 S I beta,0.0050 I - 0.9823 I gamma + 0.0010 S I beta - 0.1991 I gamma^2,-0.0011 I + 1.0093 I gamma + 0.0133 I beta gamma - 0.0633 I gamma^2
+156,50,SeparateNNs,450,0.28572,-0.0011 S I beta - 0.0024 S beta^2 - 0.0008 I beta^2,0.0138 I - 0.0497 I beta - 0.9507 I gamma + 0.0010 S I beta + 0.0016 S beta^2 + 0.0377 I beta^2 - 0.1482 I gamma^2,-0.0019 I + 1.0272 I gamma - 0.0150 I beta gamma - 0.0146 I gamma^2
+157,200,SharedMLP,650,0.2859,-0.0010 S I beta - 0.0041 S beta^2,0.0050 I - 0.9823 I gamma + 0.0010 S I beta - 0.1991 I gamma^2,-0.0011 I + 1.0093 I gamma + 0.0133 I beta gamma - 0.0633 I gamma^2
+158,200,SharedMLP,550,0.2911,-0.0010 S I beta - 0.0041 S beta^2,0.0019 I - 0.9629 I gamma + 0.0010 S I beta + 0.0040 S beta^2 - 0.2034 I gamma^2,-0.0011 I + 1.0093 I gamma + 0.0133 I beta gamma - 0.0633 I gamma^2
+159,200,SharedMLP,600,0.2911,-0.0010 S I beta - 0.0041 S beta^2,0.0019 I - 0.9629 I gamma + 0.0010 S I beta + 0.0040 S beta^2 - 0.2034 I gamma^2,-0.0011 I + 1.0093 I gamma + 0.0133 I beta gamma - 0.0633 I gamma^2
+160,200,SharedMLP,500,0.2911,-0.0010 S I beta - 0.0041 S beta^2,0.0019 I - 0.9629 I gamma + 0.0010 S I beta + 0.0040 S beta^2 - 0.2034 I gamma^2,-0.0011 I + 1.0093 I gamma + 0.0133 I beta gamma - 0.0633 I gamma^2
+161,200,SharedMLP,450,0.29504,-0.0010 S I beta - 0.0040 S beta^2 - 0.0041 I beta^2,0.0019 I - 0.9629 I gamma + 0.0010 S I beta + 0.0040 S beta^2 - 0.2034 I gamma^2,-0.0011 I + 1.0093 I gamma + 0.0133 I beta gamma - 0.0633 I gamma^2
+162,200,SharedMLP,400,0.29734,-0.0010 S I beta - 0.0041 S beta^2,0.0019 I + 0.0011 S beta - 0.9626 I gamma + 0.0010 S I beta + 0.0026 S beta^2 - 0.2099 I gamma^2,-0.0011 I + 1.0093 I gamma + 0.0133 I beta gamma - 0.0633 I gamma^2
+163,20,SeparateNNs,950,0.33666,-0.0010 S I beta,-0.0007 I - 0.9499 I gamma + 0.0010 S I beta - 0.1365 I gamma^2,-0.0043 I + 1.0523 I gamma - 0.1952 I gamma^2
+164,20,SeparateNNs,1000,0.33666,-0.0010 S I beta,-0.0007 I - 0.9499 I gamma + 0.0010 S I beta - 0.1365 I gamma^2,-0.0043 I + 1.0523 I gamma - 0.1952 I gamma^2
+165,50,SeparateNNs,400,0.34207,0.0011 S beta - 0.0011 S I beta - 0.0038 S beta^2,0.0235 I - 0.0736 I beta - 0.9046 I gamma + 0.0010 S I beta + 0.0015 S beta^2 + 0.0376 I beta^2 - 0.1696 I gamma^2,-0.0019 I + 1.0272 I gamma - 0.0150 I beta gamma - 0.0146 I gamma^2
+166,20,SeparateNNs,900,0.35502,-0.0010 S I beta,-0.0007 I - 0.9499 I gamma + 0.0010 S I beta - 0.1365 I gamma^2,-0.0044 I + 1.0470 I gamma + 0.0100 I beta gamma - 0.2033 I gamma^2
+167,20,SeparateNNs,850,0.35502,-0.0010 S I beta,-0.0007 I - 0.9499 I gamma + 0.0010 S I beta - 0.1365 I gamma^2,-0.0044 I + 1.0470 I gamma + 0.0100 I beta gamma - 0.2033 I gamma^2
+168,20,SeparateNNs,750,0.36292,-0.0010 S I beta,0.0009 I - 0.9661 I gamma + 0.0010 S I beta - 0.1442 I gamma^2,-0.0044 I + 1.0470 I gamma + 0.0100 I beta gamma - 0.2033 I gamma^2
+169,20,SeparateNNs,800,0.36292,-0.0010 S I beta,0.0009 I - 0.9661 I gamma + 0.0010 S I beta - 0.1442 I gamma^2,-0.0044 I + 1.0470 I gamma + 0.0100 I beta gamma - 0.2033 I gamma^2
+170,20,SeparateNNs,650,0.36292,-0.0010 S I beta,0.0009 I - 0.9661 I gamma + 0.0010 S I beta - 0.1442 I gamma^2,-0.0044 I + 1.0470 I gamma + 0.0100 I beta gamma - 0.2033 I gamma^2
+171,20,SeparateNNs,550,0.36292,-0.0010 S I beta,0.0009 I - 0.9661 I gamma + 0.0010 S I beta - 0.1442 I gamma^2,-0.0044 I + 1.0470 I gamma + 0.0100 I beta gamma - 0.2033 I gamma^2
+172,20,SeparateNNs,700,0.36292,-0.0010 S I beta,0.0009 I - 0.9661 I gamma + 0.0010 S I beta - 0.1442 I gamma^2,-0.0044 I + 1.0470 I gamma + 0.0100 I beta gamma - 0.2033 I gamma^2
+173,20,SeparateNNs,600,0.36292,-0.0010 S I beta,0.0009 I - 0.9661 I gamma + 0.0010 S I beta - 0.1442 I gamma^2,-0.0044 I + 1.0470 I gamma + 0.0100 I beta gamma - 0.2033 I gamma^2
+174,20,SeparateNNs,450,0.36381,-0.0010 S I beta - 0.0009 I beta^2,0.0009 I - 0.9661 I gamma + 0.0010 S I beta - 0.1442 I gamma^2,-0.0044 I + 1.0470 I gamma + 0.0100 I beta gamma - 0.2033 I gamma^2
+175,20,SeparateNNs,500,0.36381,-0.0010 S I beta - 0.0009 I beta^2,0.0009 I - 0.9661 I gamma + 0.0010 S I beta - 0.1442 I gamma^2,-0.0044 I + 1.0470 I gamma + 0.0100 I beta gamma - 0.2033 I gamma^2
+176,100,SeparateNNs,950,0.37215,-0.0010 S I beta,-0.9278 I gamma + 0.0010 S I beta - 0.2591 I gamma^2,0.0014 I + 0.9745 I gamma + 0.1117 I gamma^2
+177,100,SeparateNNs,1000,0.37215,-0.0010 S I beta,-0.9278 I gamma + 0.0010 S I beta - 0.2591 I gamma^2,0.0014 I + 0.9745 I gamma + 0.1117 I gamma^2
+178,100,SeparateNNs,900,0.37215,-0.0010 S I beta,-0.9278 I gamma + 0.0010 S I beta - 0.2591 I gamma^2,0.0014 I + 0.9745 I gamma + 0.1117 I gamma^2
+179,100,SeparateNNs,650,0.40415,-0.0010 S I beta,0.0026 I - 0.9511 I gamma + 0.0010 S I beta - 0.2833 I gamma^2,0.0014 I + 0.9775 I gamma - 0.0042 I beta gamma + 0.1127 I gamma^2
+180,100,SeparateNNs,800,0.40415,-0.0010 S I beta,0.0026 I - 0.9511 I gamma + 0.0010 S I beta - 0.2833 I gamma^2,0.0014 I + 0.9775 I gamma - 0.0042 I beta gamma + 0.1127 I gamma^2
+181,100,SeparateNNs,750,0.40415,-0.0010 S I beta,0.0026 I - 0.9511 I gamma + 0.0010 S I beta - 0.2833 I gamma^2,0.0014 I + 0.9775 I gamma - 0.0042 I beta gamma + 0.1127 I gamma^2
+182,100,SeparateNNs,700,0.40415,-0.0010 S I beta,0.0026 I - 0.9511 I gamma + 0.0010 S I beta - 0.2833 I gamma^2,0.0014 I + 0.9775 I gamma - 0.0042 I beta gamma + 0.1127 I gamma^2
+183,100,SeparateNNs,600,0.40415,-0.0010 S I beta,0.0026 I - 0.9511 I gamma + 0.0010 S I beta - 0.2833 I gamma^2,0.0014 I + 0.9775 I gamma - 0.0042 I beta gamma + 0.1127 I gamma^2
+184,100,SeparateNNs,850,0.40415,-0.0010 S I beta,0.0026 I - 0.9511 I gamma + 0.0010 S I beta - 0.2833 I gamma^2,0.0014 I + 0.9775 I gamma - 0.0042 I beta gamma + 0.1127 I gamma^2
+185,100,SeparateNNs,550,0.40719,-0.0010 S I beta - 0.0030 S beta^2,0.0026 I - 0.9511 I gamma + 0.0010 S I beta - 0.2833 I gamma^2,0.0014 I + 0.9775 I gamma - 0.0042 I beta gamma + 0.1127 I gamma^2
+186,100,SeparateNNs,500,0.41744,-0.0010 S I beta - 0.0030 S beta^2 - 0.0021 I beta^2,-0.9353 I gamma + 0.0010 S I beta + 0.0027 S beta^2 - 0.2913 I gamma^2,0.0014 I + 0.9775 I gamma - 0.0042 I beta gamma + 0.1127 I gamma^2
+187,150,SeparateNNs,400,0.48627,-0.0010 S I beta - 0.0012 S beta^2,0.0311 I beta - 1.1391 I gamma + 0.0009 S I beta + 0.0014 S beta^2 - 0.0294 I beta^2 + 0.1791 I beta gamma - 0.2241 I gamma^2,-0.0010 I + 1.0083 I gamma - 0.0191 I gamma^2
+188,150,SharedMLP,400,0.5011,-0.0010 S I beta,0.3167 gamma - 0.9986 I gamma + 0.0010 S I beta - 0.1183 I gamma^2,-0.0011 I + 0.0019 I beta + 1.0001 I gamma - 0.0174 I beta gamma + 0.0457 I gamma^2
+189,100,SeparateNNs,400,0.51872,-0.0010 S I beta - 0.0030 S beta^2 - 0.0021 I beta^2,-0.9353 I gamma + 0.0010 S I beta + 0.0027 S beta^2 - 0.2913 I gamma^2,-0.0058 I + 0.0105 I beta + 1.0110 I gamma - 0.0614 I beta gamma + 0.1420 I gamma^2
+190,100,SeparateNNs,450,0.51872,-0.0010 S I beta - 0.0030 S beta^2 - 0.0021 I beta^2,-0.9353 I gamma + 0.0010 S I beta + 0.0027 S beta^2 - 0.2913 I gamma^2,-0.0058 I + 0.0105 I beta + 1.0110 I gamma - 0.0614 I beta gamma + 0.1420 I gamma^2
+191,20,SeparateNNs,400,0.54826,0.0012 S beta - 0.0010 S I beta - 0.0024 S beta^2,0.0066 I - 0.0020 I beta - 1.0672 I gamma + 0.0010 S I beta + 0.0007 S beta^2 - 0.0047 I beta^2 + 0.1166 I beta gamma - 0.1963 I gamma^2,-0.0044 I + 1.0470 I gamma + 0.0100 I beta gamma - 0.2033 I gamma^2
+192,50,ScenarioNet,400,0.60247,0.0007 I - 0.0010 S I beta - 0.0013 S beta^2 + 0.0012 I beta^2 - 0.0352 I beta gamma,-0.0035 I + 0.0457 I beta - 1.1830 I gamma + 0.0009 S I beta + 0.0011 S beta^2 - 0.0448 I beta^2 + 0.2481 I beta gamma - 0.2076 I gamma^2,-0.0007 I + 1.0069 I gamma - 0.0049 I beta gamma - 0.0077 I gamma^2
+193,200,SeparateNNs,400,0.9175,-0.0010 S I beta - 0.0035 S beta^2,0.0055 I - 0.7333 gamma - 1.0321 I gamma + 0.0010 S I beta + 0.0024 S beta^2 - 0.0360 I gamma^2,0.0020 I + 0.9897 I gamma - 0.0306 I beta gamma + 0.1043 I gamma^2
+194,150,ScenarioNet,400,0.93578,0.0011 I - 0.0010 S I beta - 0.0013 S beta^2 - 0.0026 I beta^2 - 0.0101 I beta gamma,0.0015 I - 0.7444 gamma - 0.9621 I gamma + 0.0010 S I beta + 0.0014 S beta^2 - 0.1689 I gamma^2,-0.0006 I beta + 1.0009 I gamma - 0.0039 I gamma^2
+195,50,SharedMLP,400,1.86319,0.0010 I - 0.0010 S I beta - 0.0033 S beta^2 - 0.0221 I beta gamma,-1.7418 gamma - 1.0054 I gamma + 0.0009 S I beta + 0.0035 S beta^2 - 0.0690 I gamma^2,-0.0028 I + 0.0020 I beta + 1.0305 I gamma - 0.0176 I beta gamma

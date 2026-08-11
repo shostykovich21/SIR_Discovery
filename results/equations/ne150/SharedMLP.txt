@@ -1,0 +1,79 @@
+N_ENSEMBLE=150 | SharedMLP
+============================================================
+
+--- threshold=400 ---
+(S)' = -0.001 S I beta
+(I)' =  0.317 gamma + -0.999 I gamma +  0.001 S I beta + -0.118 I gamma^2
+(R)' = -0.001 I +  0.002 I beta +  1.000 I gamma + -0.017 I beta gamma +  0.046 I gamma^2
+
+
+--- threshold=450 ---
+(S)' = -0.001 S I beta + -0.002 I beta^2
+(I)' =  0.002 I + -0.967 I gamma +  0.001 S I beta + -0.166 I gamma^2
+(R)' =  0.993 I gamma + -0.007 I beta gamma +  0.044 I gamma^2
+
+
+--- threshold=500 ---
+(S)' = -0.001 S I beta + -0.002 I beta^2
+(I)' =  0.002 I + -0.967 I gamma +  0.001 S I beta + -0.166 I gamma^2
+(R)' =  0.993 I gamma + -0.007 I beta gamma +  0.044 I gamma^2
+
+
+--- threshold=550 ---
+(S)' = -0.001 S I beta
+(I)' =  0.002 I + -0.967 I gamma +  0.001 S I beta + -0.166 I gamma^2
+(R)' =  0.993 I gamma + -0.007 I beta gamma +  0.044 I gamma^2
+
+
+--- threshold=600 ---
+(S)' = -0.001 S I beta
+(I)' =  0.002 I + -0.967 I gamma +  0.001 S I beta + -0.166 I gamma^2
+(R)' =  0.993 I gamma + -0.007 I beta gamma +  0.044 I gamma^2
+
+
+--- threshold=650 ---
+(S)' = -0.001 S I beta
+(I)' =  0.002 I + -0.967 I gamma +  0.001 S I beta + -0.166 I gamma^2
+(R)' =  0.993 I gamma + -0.007 I beta gamma +  0.044 I gamma^2
+
+
+--- threshold=700 ---
+(S)' = -0.001 S I beta
+(I)' =  0.002 I + -0.967 I gamma +  0.001 S I beta + -0.166 I gamma^2
+(R)' =  0.993 I gamma + -0.007 I beta gamma +  0.044 I gamma^2
+
+
+--- threshold=750 ---
+(S)' = -0.001 S I beta
+(I)' =  0.002 I + -0.967 I gamma +  0.001 S I beta + -0.166 I gamma^2
+(R)' =  0.993 I gamma + -0.007 I beta gamma +  0.044 I gamma^2
+
+
+--- threshold=800 ---
+(S)' = -0.001 S I beta
+(I)' =  0.002 I + -0.967 I gamma +  0.001 S I beta + -0.166 I gamma^2
+(R)' =  0.993 I gamma + -0.007 I beta gamma +  0.044 I gamma^2
+
+
+--- threshold=850 ---
+(S)' = -0.001 S I beta
+(I)' =  0.002 I + -0.967 I gamma +  0.001 S I beta + -0.166 I gamma^2
+(R)' =  0.993 I gamma + -0.007 I beta gamma +  0.044 I gamma^2
+
+
+--- threshold=900 ---
+(S)' = -0.001 S I beta
+(I)' = -0.948 I gamma +  0.001 S I beta + -0.151 I gamma^2
+(R)' =  0.993 I gamma + -0.007 I beta gamma +  0.044 I gamma^2
+
+
+--- threshold=950 ---
+(S)' = -0.001 S I beta
+(I)' = -0.948 I gamma +  0.001 S I beta + -0.151 I gamma^2
+(R)' =  0.988 I gamma +  0.040 I gamma^2
+
+
+--- threshold=1000 ---
+(S)' = -0.001 S I beta
+(I)' = -0.948 I gamma +  0.001 S I beta + -0.151 I gamma^2
+(R)' =  0.988 I gamma +  0.040 I gamma^2

@@ -1,0 +1,79 @@
+N_ENSEMBLE=150 | ScenarioNet
+============================================================
+
+--- threshold=400 ---
+(S)' =  0.001 I + -0.001 S I beta + -0.001 S beta^2 + -0.003 I beta^2 + -0.010 I beta gamma
+(I)' =  0.002 I + -0.744 gamma + -0.962 I gamma +  0.001 S I beta +  0.001 S beta^2 + -0.169 I gamma^2
+(R)' = -0.001 I beta +  1.001 I gamma + -0.004 I gamma^2
+
+
+--- threshold=450 ---
+(S)' = -0.001 S I beta + -0.003 I beta^2
+(I)' =  0.001 I + -0.963 I gamma +  0.001 S I beta +  0.001 S beta^2 + -0.184 I gamma^2
+(R)' =  1.003 I gamma + -0.003 I beta gamma + -0.003 I gamma^2
+
+
+--- threshold=500 ---
+(S)' = -0.001 S I beta + -0.003 I beta^2
+(I)' =  0.002 I + -0.970 I gamma +  0.001 S I beta + -0.183 I gamma^2
+(R)' =  1.003 I gamma + -0.003 I beta gamma + -0.003 I gamma^2
+
+
+--- threshold=550 ---
+(S)' = -0.001 S I beta
+(I)' =  0.002 I + -0.970 I gamma +  0.001 S I beta + -0.183 I gamma^2
+(R)' =  1.003 I gamma + -0.003 I beta gamma + -0.003 I gamma^2
+
+
+--- threshold=600 ---
+(S)' = -0.001 S I beta
+(I)' =  0.002 I + -0.970 I gamma +  0.001 S I beta + -0.183 I gamma^2
+(R)' =  1.003 I gamma + -0.003 I beta gamma + -0.003 I gamma^2
+
+
+--- threshold=650 ---
+(S)' = -0.001 S I beta
+(I)' =  0.002 I + -0.970 I gamma +  0.001 S I beta + -0.183 I gamma^2
+(R)' =  1.003 I gamma + -0.003 I beta gamma + -0.003 I gamma^2
+
+
+--- threshold=700 ---
+(S)' = -0.001 S I beta
+(I)' =  0.002 I + -0.970 I gamma +  0.001 S I beta + -0.183 I gamma^2
+(R)' =  1.003 I gamma + -0.003 I beta gamma + -0.003 I gamma^2
+
+
+--- threshold=750 ---
+(S)' = -0.001 S I beta
+(I)' =  0.002 I + -0.970 I gamma +  0.001 S I beta + -0.183 I gamma^2
+(R)' =  1.003 I gamma + -0.003 I beta gamma + -0.003 I gamma^2
+
+
+--- threshold=800 ---
+(S)' = -0.001 S I beta
+(I)' =  0.002 I + -0.970 I gamma +  0.001 S I beta + -0.183 I gamma^2
+(R)' =  1.003 I gamma + -0.003 I beta gamma + -0.003 I gamma^2
+
+
+--- threshold=850 ---
+(S)' = -0.001 S I beta
+(I)' =  0.002 I + -0.970 I gamma +  0.001 S I beta + -0.183 I gamma^2
+(R)' =  1.003 I gamma + -0.003 I beta gamma + -0.003 I gamma^2
+
+
+--- threshold=900 ---
+(S)' = -0.001 S I beta
+(I)' = -0.945 I gamma +  0.001 S I beta + -0.163 I gamma^2
+(R)' =  1.003 I gamma + -0.003 I beta gamma + -0.003 I gamma^2
+
+
+--- threshold=950 ---
+(S)' = -0.001 S I beta
+(I)' = -0.945 I gamma +  0.001 S I beta + -0.163 I gamma^2
+(R)' =  1.001 I gamma + -0.005 I gamma^2
+
+
+--- threshold=1000 ---
+(S)' = -0.001 S I beta
+(I)' = -0.945 I gamma +  0.001 S I beta + -0.163 I gamma^2
+(R)' =  1.001 I gamma + -0.005 I gamma^2
